@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+/.idea/*
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build outputs
+**/build/
+
+# Secrets — API keys for Phase 1 hosted LLM live here, never committed.
+secrets.properties
+apikey.properties

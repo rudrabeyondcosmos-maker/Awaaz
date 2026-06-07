@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Compose owns the real theming (see ui/theme). This XML theme only exists
+      so the Activity has a valid launch theme before Compose takes over.
+    -->
+    <style name="Theme.Awaaz" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

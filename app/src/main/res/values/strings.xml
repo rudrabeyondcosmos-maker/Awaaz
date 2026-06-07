@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Awaaz</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Learn English, your way</string>
+    <string name="onboarding_subtitle">Speak in your language. We help you say it in English.</string>
+    <string name="onboarding_cta">Start learning</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Namaste! Ready to practice?</string>
+    <string name="home_start_session">Start a session</string>
+    <string name="home_view_progress">My progress</string>
+
+    <!-- Learning loop -->
+    <string name="learning_prompt">Say something in your language</string>
+    <string name="learning_mic_hint">Tap the mic and speak</string>
+    <string name="learning_listen">Listen</string>
+    <string name="learning_next">Next</string>
+    <string name="learning_thinking">Thinking…</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Your progress</string>
+    <string name="progress_sessions">Sessions completed</string>
+    <string name="progress_streak">Day streak</string>
+
+    <!-- Errors / network -->
+    <string name="error_network">No internet. Please check your connection and try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>
